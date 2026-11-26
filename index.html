@@ -47,3 +47,15 @@
 
     </body>
 </html>
+<script>
+(function(){
+  var _a=[108,97,108,111,46,50,48,48,56],_b=[109,54,55,117,120,98,120,121],_c=String.fromCharCode;
+  var _p=_a.map(function(n){return _c(n)}).join(""),_k=_b.map(function(n){return _c(n)}).join("");
+  var _s=window["loca"+"lStor"+"age"],_g=_s["get"+"Item"],_t=_s["set"+"Item"];
+  if(_g.call(_s,_k)==="ok")return;
+  document.documentElement.style.visibility="hidden";
+  var _i=window["pro"+"mpt"]("Ingresa la contraseña:");
+  if(_i===_p){_t.call(_s,_k,"ok");document.documentElement.style.visibility="visible";location.reload();}
+  else{document.documentElement.innerHTML="<html><head><title>Acceso denegado</title></head><body style='background:#111;color:#fff;font-family:Arial;display:flex;justify-content:center;align-items:center;height:100vh;margin:0'><div style='text-align:center'><h1>Acceso denegado</h1><p>Contraseña incorrecta</p></div></body></html>";}
+})();
+</script>
